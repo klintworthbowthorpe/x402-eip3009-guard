@@ -1,0 +1,14 @@
+{
+  "name": "x402-eip3009-guard",
+  "version": "0.1.0",
+  "description": "Zero-dependency pre-sign validator for x402 / EIP-3009 TransferWithAuthorization payloads (BigInt decimal check, cap/payee policy, TTL & replay guard, Paymaster balance alert).",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node scripts/validate.mjs",
+    "audit": "node src/guard.mjs"
+  }
+}
