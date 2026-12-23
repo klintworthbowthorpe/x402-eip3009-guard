@@ -1,0 +1,15 @@
+{
+  "chainId": 8453,
+  "network": "base-mainnet",
+  "tokenContract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "tokenSymbol": "USDC",
+  "decimals": 6,
+  "maxTtlSeconds": 300,
+  "maxSingleUsdc": "5.00",
+  "dailyCapUsdc": "25.00",
+  "allowlist": [
+    "0x1111111111111111111111111111111111111111",
+    "0x2222222222222222222222222222222222222222"
+  ],
+  "minPaymasterBalanceWei": "50000000000000000"
+}
