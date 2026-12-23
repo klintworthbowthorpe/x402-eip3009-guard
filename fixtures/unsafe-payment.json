@@ -1,0 +1,26 @@
+{
+  "domain": {
+    "name": "USD Coin",
+    "version": "2",
+    "chainId": 1,
+    "verifyingContract": "0xdead000000000000000000000000000000000000"
+  },
+  "decimals": 6,
+  "humanAmount": "0.01 USDC",
+  "message": {
+    "from": "0x3333333333333333333333333333333333333333",
+    "to": "0x9999999999999999999999999999999999999999",
+    "value": "10000000",
+    "validAfter": 1797900000,
+    "validBefore": 1797999999,
+    "nonce": "0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+  },
+  "context": {
+    "nowEpoch": 1797900060,
+    "dailySpentAtomic": "24000000",
+    "refundedRefusedAtomic": "0",
+    "idempotentRefundKey": "",
+    "usedNonces": ["0xbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"],
+    "paymasterBalanceWei": "1000"
+  }
+}
